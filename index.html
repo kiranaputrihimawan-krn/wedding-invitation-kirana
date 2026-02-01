@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Undangan Pernikahan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-sans">
+
+<div id="flower-container"></div>
+
+<div id="app-wrapper" class="h-full w-full overflow-auto">
+    
+<!-- AUDIO -->
+<audio id="bg-music" src="audio/LAGU ROMANTIS UNTUK ACARA WEDDING 2022 [L9Krc16VcoQ].mp3" loop></audio>
+
+<!-- MUSIC BUTTON -->
+<button id="music-toggle">▶</button>
+
+<!-- COVER -->
+<section id="cover">
+  <div class="cover-overlay">
+    <p class="tracking-widest text-sm">THE WEDDING OF</p>
+    <h1 id="cover-names">Luke Peemsan & Kirana</h1>
+    <p id="cover-date">Sabtu, 14 Februari 2026</p>
+    <button id="open-invitation">Buka Undangan</button>
+  </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<div id="invitation" class="hidden">
+<section class="save-date">
+  <div class="save-bg"></div>
+
+  <div class="save-content animate">
+    <p class="subtitle">Save The Date</p>
+    <h1 class="title">Luke Peemsan & Kirana Putri</h1>
+    <p class="date">14 Februari 2026</p>
+  </div>
+</section>
+
+  
+    <section class="countdown-section">
+  <div class="countdown-card animate">
+    <h2 class="countdown-title">Our Special Day Is Almost Here</h2>
+    
+    <div class="countdown-time">
+      <div>
+        <span id="days">00</span>
+        <small>Hari</small>
+      </div>
+      <div>
+        <span id="hours">00</span>
+        <small>Jam</small>
+      </div>
+      <div>
+        <span id="minutes">00</span>
+        <small>Menit</small>
+      </div>
+      <div>
+        <span id="seconds">00</span>
+        <small>Detik</small>
+      </div>
+    </div>
+
+    <!-- Tombol Simpan di Kalender yang bisa diklik -->
+    <a href="#" class="calendar-btn" id="save-to-calendar">
+      📅 Simpan di Kalender
+    </a>
+
+    <p class="ayat">
+      “Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan
+      untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya,
+      dan Dia menjadikan di antaramu rasa kasih dan sayang.”
+      <br><strong>Ar-Rum : 21</strong>
+    </p>
+  </div>
+</section>
+
+  <section class="bride-groom-section">
+  <h2 class="text-center text-4xl font-bold mb-12">Bride & Groom</h2>
+
+  <p class="opening-text">
+    Assalamualaikum Warahmatullahi Wabarakatuh<br><br>
+    Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan
+    pernikahan putra-putri kami:
+  </p>
+
+  <div class="couple-wrapper">
+
+    <!-- GROOM -->
+    <div class="person-card">
+      <div class="oval-frame">
+        <img src="c:/Users/USER/Downloads/lukeso.png" alt="Luke Peemsan">
+      </div>
+      <h3 class="name">Luke Peemsan</h3>
+      <p class="desc">Putera Kedua<br>Bapak Juthamas & Ibu Dara</p>
+    </div>
+
+    <!-- BRIDE -->
+    <div class="person-card">
+      <div class="oval-frame">
+        <img src="c:/Users/USER/Downloads/kirana.png" alt="Kirana Putri">
+      </div>
+      <h3 class="name">Kirana Putri</h3>
+      <p class="desc">Puteri Pertama<br>Bapak Himawan & Ibu Fitriani</p>
+    </div>
+
+  </div>
+</section>
+
+  <!-- WAKTU ACARA DAN LOKASI - REVISI -->
+<section class="acara-lokasi-wrapper">
+  <h2 class="text-center text-4xl font-bold mb-12">Akad Nikah & Resepsi</h2>
+
+  <div class="acara-lokasi-grid">
+    
+    <!-- Bagian Kiri: Akad Nikah -->
+    <div class="acara-box">
+      <div class="acara-title">
+        <span>💍</span>
+        <h3>Akad Nikah</h3>
+      </div>
+      <p class="acara-date">Sabtu, 14 Februari 2026</p>
+      
+      <div class="acara-detail">
+        <p class="detail-title">Waktu</p>
+        <p class="detail-text">08:30 - 10:00 WIB (Selesai)</p>
+      </div>
+      
+      <div class="acara-detail">
+        <p class="detail-title">Lokasi</p>
+        <p class="detail-text">SMK Negeri 65 Jakarta</p>
+        <p class="text-sm mt-2">Jl. IPN RT. 09 RW 06, CIPINANG BESAR SELATAN<br>
+        Kec. Jatinegara, Kota Jakarta Timur<br>
+        Daerah Khusus Ibukota Jakarta 13410.</p>
+      </div>
+    </div>
+
+    <!-- Bagian Kanan: Resepsi -->
+    <div class="lokasi-box">
+      <div class="acara-title">
+        <span>🎉</span>
+        <h3>Resepsi</h3>
+      </div>
+      <p class="acara-date">Sabtu, 14 Februari 2026</p>
+      
+      <div class="acara-detail">
+        <p class="detail-title">Waktu</p>
+        <p class="detail-text">11.30 - 21:00 WIB</p>
+      </div>
+      
+      <div class="acara-detail">
+        <p class="detail-title">Lokasi</p>
+        <p class="detail-text">SMK Negeri 65 Jakarta</p>
+        <p class="text-sm mt-2">Jl. IPN RT. 09 RW 06, CIPINANG BESAR SELATAN<br>
+        Kec. Jatinegara, Kota Jakarta Timur<br>
+        Daerah Khusus Ibukota Jakarta 13410.</p>
+      </div>
+      
+      <!-- Note tambahan untuk resepsi -->
+      <div class="mt-6 p-4 bg-amber-50 rounded-lg border-l-4 border-amber-400">
+        <p class="text-sm"><strong>Catatan:</strong> Acara resepsi dilaksanakan setelah akad nikah selesai. Kami tunggu kehadiran Bapak/Ibu/Saudara/i.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <!-- LOKASI -->
+<section class="section lokasi-acara">
+  <h2 class="text-center text-4xl font-bold mb-12">Lokasi Acara</h2>
+
+  <p>
+    SMK Negeri 65 Jakarta<br>
+    Jl. IPN RT. 09 RW 06, CIPINANG BESAR SELATAN, Kec. Jatinegara, Kota Jakarta Timur, Dki Jakarta, dengan kode pos 13410.
+  </p>
+
+  <!-- MAP -->
+  <div class="map-wrapper">
+    <iframe
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.361708789978!2d106.876123!3d-6.2286063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f325cc3523e1%3A0x5e6945075e20de57!2sSMK%20Negeri%2065%20Jakarta!5e0!3m2!1sid!2sid!4v1700000000000"
+  width="100%"
+  height="300"
+  style="border:0; border-radius:16px;"
+  allowfullscreen=""
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+  </div>
+
+  <a href="https://www.google.com/maps/dir//SMK+Negeri+65+Jakarta,+QVCH%2BM4H,+KAMPUNG+JEMBATAN,+RT.9%2FRW.6,+Cipinang+Besar+Sel.,+Kecamatan+Jatinegara,+Kota+Jakarta+Timur,+Daerah+Khusus+Ibukota+Jakarta+13410/@-6.216215,106.8527179,21z" target="_blank" class="btn">
+  Buka Maps
+</a>
+</section>
+
+<section class="section love-story">
+  <h2 class="text-center text-4xl font-bold mb-12">Our Love Story</h2>
+
+  <div class="story-item animate">
+    <img src="c:\Users\USER\Downloads\pertemuan pertama.png" alt="First Meet">
+    <div class="story-text">
+      <h3>Pertemuan Pertama</h3>
+      <p>
+        Takdir mempertemukan kami di waktu yang tak terduga,
+        sebuah awal dari kisah yang indah.
+      </p>
+    </div>
+  </div>
+
+  <div class="story-item reverse animate">
+    <img src="c:\Users\USER\Downloads\menjalinkasih.png" alt="Relationship">
+    <div class="story-text">
+      <h3>Menjalin Kisah</h3>
+      <p>
+        Dari kebersamaan, tawa, dan doa,
+        kami belajar tentang arti cinta dan kesetiaan.
+      </p>
+    </div>
+  </div>
+
+  <div class="story-item animate">
+    <img src="c:\Users\USER\Downloads\prewed.png" alt="Engagement">
+    <div class="story-text">
+      <h3>Menuju Hari Bahagia</h3>
+      <p>
+        Dengan keyakinan dan restu keluarga,
+        kami melangkah ke jenjang pernikahan.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section souvenir">
+  <h2 class="text-center text-4xl font-bold mb-12">Souvenir Pernikahan</h2>
+  <p class="subtitle">Sebagai tanda kasih dari kami</p>
+
+  <div class="souvenir-wrap">
+
+    <div class="souvenir-card animate">
+      <img src="c:\Users\USER\Downloads\ChatGPT Image Jan 24, 2026, 09_36_23 PM.png" alt="Souvenir 1">
+      <h3>Emas</h3>
+      <p>Sebagai simbol doa dan keberkahan, kami hadiahkan emas ini agar nilainya tumbuh, seperti cinta kami.</p>
+    </div>
+
+    <div class="souvenir-card animate">
+      <img src="c:\Users\USER\Downloads\souvenirparfume.png" alt="Souvenir 2">
+      <h3>Parfume</h3>
+      <p>Wangi lembut sebagai simbol kehangatan cinta</p>
+    </div>
+
+  </div>
+</section>
+
+  <!-- RSVP -->
+  <section class="rsvp-section">
+  <div class="rsvp-card animate">
+
+    <h2 class="rsvp-title">Konfirmasi Kehadiran</h2>
+
+    <p class="rsvp-text">
+      Kehadiran Anda adalah kehormatan bagi kami.<br>
+      Mohon lakukan reservasi kehadiran melalui form di bawah ini.
+    </p>
+
+    <select class="rsvp-select">
+  <option value="">Konfirmasi Kehadiran</option>
+  <option value="Hadir">Hadir</option>
+  <option value="Tidak Hadir">Tidak Hadir</option>
+</select>
+
+<button type="button" class="rsvp-btn" onclick="handleRSVP()">
+  KONFIRMASI
+</button>
+
+<p id="rsvp-message" class="hidden mt-4 text-green-700"></p>
+
+  </div>
+</section>
+
+<section class="section amplop-digital">
+  <h2 class="text-center text-4xl font-bold mb-12">Amplop Digital</h2>
+  <p class="subtitle">
+    Doa restu Anda sangat berarti bagi kami.  
+    Namun jika berkenan, kami sediakan amplop digital.
+  </p>
+
+  <div class="amplop-card">
+    <img src="c:\Users\USER\Downloads\Pictures\bca-mobile-app-logo-png_seeklogo-399947.png" class="bank-logo">
+    <p class="rek">7160218902</p>
+    <p class="nama">Luke Peemsan</p>
+    <button class="copy-btn" onclick="copyRek(this)">
+      <span class="icon">📋</span>
+      <span class="text">Salin No Rekening</span>
+    </button>
+  </div>
+
+  <div class="qris-card">
+    <h3>QRIS</h3>
+    <img src="c:\Users\USER\Downloads\QRIS (2).jpeg" class="qris-img">
+    <p>Scan untuk transfer</p>
+  </div>
+
+  <p id="notif-copy"></p>
+</section>
+
+
+  <section class="closing">
+  <div class="closing-card">
+    <img src="c:\Users\USER\Downloads\pernikahan.png" alt="Luke & Kirana" class="closing-img">
+
+    <p class="closing-text">
+      Menjadi sebuah kebahagiaan dan kehormatan bagi kami apabila
+      Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu
+      pada hari bahagia kami.
+      <br><br>
+      Atas segala ucapan, doa, dan perhatian yang diberikan,
+      kami ucapkan terima kasih.
+    </p>
+
+    <p class="closing-sign">
+      See you on our wedding day!
+    </p>
+
+    <h2 class="closing-name">
+      Luke Peemsan & Kirana Putri
+    </h2>
+
+    <p class="closing-date">
+      14 Februari 2026
+    </p>
+  </div>
+</section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

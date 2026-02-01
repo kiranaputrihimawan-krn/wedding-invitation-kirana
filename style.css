@@ -1,0 +1,858 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #d1f3c4;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* COVER */
+#cover {
+  position: fixed;
+  inset: 0;
+  background: url('img/cover_bg.jpg') center/cover no-repeat;
+}
+
+.cover-overlay {
+  height: 100%;
+  background: linear-gradient(
+    rgba(255,248,245,0.25),
+    rgba(255,248,245,0.25)
+  );
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+#cover h1 {
+  font-size: 3rem;
+  margin: 10px 0;
+}
+
+#open-invitation {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: #D4A574;
+  color: white;
+  border-radius: 999px;
+}
+
+/* SECTION */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* CSS untuk notifikasi kalender */
+.calendar-notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #10b981;
+  color: white;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(16, 185, 129, 0.3);
+  z-index: 9999;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.notif-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.notif-content span {
+  font-size: 1.5rem;
+}
+
+.notif-content p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* CSS untuk tombol kalender */
+.calendar-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #d4a574;
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  text-decoration: none;
+  margin: 2rem 0;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.calendar-btn:hover {
+  background: #8b7355;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(212, 165, 116, 0.3);
+}
+
+/* FOTO */
+.bride-groom-section {
+  padding: 70px 20px;
+  background: #d1f3c4;
+  text-align: center;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.bride-groom-section .title {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.opening-text {
+  max-width: 600px;
+  margin: 0 auto 50px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.couple-wrapper {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.person-card {
+  max-width: 260px;
+}
+
+.oval-frame {
+  width: 220px;
+  height: 300px;
+  border-radius: 50% / 60%;
+  overflow: hidden;
+  border: 6px solid #d6e5ce;
+  margin: 0 auto 20px;
+  background: #fff;
+}
+
+.oval-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.name {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.desc {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .oval-frame {
+    width: 200px;
+    height: 270px;
+  }
+}
+/* BUTTON */
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 24px;
+  background: #5D4E37;
+  color: white;
+  border-radius: 999px;
+}
+
+/* MUSIC */
+#music-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #D4A574;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 50%;
+  z-index: 99;
+}
+
+.save-date {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* FOTO BACKGROUND */
+.save-bg {
+  position: absolute;
+  inset: 0;
+  background: url('img/cover_bg.jpg') center/cover no-repeat;
+  filter: brightness(0.6) blur(1.5px);
+  transform: scale(1.1);
+}
+
+/* overlay gelap */
+.save-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.save-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.save-content .title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 60px;
+  margin: 20px 0;
+}
+
+.animate {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease;
+}
+
+.animate.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* WADAH BUNGA */
+.falling-flowers {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 999;
+  overflow: hidden;
+}
+
+/* BUNGA */
+.flower {
+  position: absolute;
+  top: -50px;
+  font-size: 18px;
+  opacity: 0.8;
+  animation-name: flower-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+/* ANIMASI JATUH */
+@keyframes flower-fall {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* VARIASI KECEPATAN & UKURAN */
+.flower.small {
+  font-size: 14px;
+  animation-duration: 12s;
+}
+
+.flower.medium {
+  font-size: 18px;
+  animation-duration: 16s;
+}
+
+.flower.large {
+  font-size: 22px;
+  animation-duration: 20s;
+}
+
+.waktu-acara {
+  background: #d1f3c4;
+}
+
+.event-card {
+  max-width: 420px;
+  margin: 15px auto;
+  background: white;
+  border-radius: 16px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.event-icon {
+  width: 46px;
+  height: 46px;
+  background: #E6F0DC;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.event-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.map-wrapper {
+  width: 100%;
+  max-width: 420px;
+  height: 280px;
+  margin: 20px auto;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.map-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.love-story {
+  background: #d1f3c4;
+}
+
+.love-story h2 {
+  margin-bottom: 40px;
+}
+
+.story-item {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+.story-item.reverse {
+  flex-direction: row-reverse;
+}
+
+.story-item img {
+  width: 45%;
+  max-width: 280px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.story-text {
+  max-width: 420px;
+  text-align: left;
+}
+
+.story-text h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.story-text p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .story-item,
+  .story-item.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .story-item img {
+    width: 100%;
+  }
+
+  .story-text {
+    text-align: center;
+  }
+}
+
+.souvenir {
+  background: #d1f3c4;
+}
+
+.souvenir .subtitle {
+  font-size: 14px;
+  margin-bottom: 35px;
+  color: #777;
+}
+
+.souvenir-wrap {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.souvenir-card {
+  background: white;
+  width: 240px;
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform .4s ease;
+}
+
+.souvenir-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 15px;
+}
+
+.souvenir-card h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.souvenir-card p {
+  font-size: 14px;
+  color: #666;
+}
+
+.souvenir-card:hover {
+  transform: translateY(-8px);
+}
+
+.countdown-section {
+  padding: 80px 20px;
+  background: #d1f3c4;
+  display: flex;
+  justify-content: center;
+}
+
+.countdown-card {
+  max-width: 420px;
+  background: rgba(255,255,255,0.55);
+  backdrop-filter: blur(6px);
+  border-radius: 24px;
+  padding: 40px 25px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+.countdown-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  margin-bottom: 25px;
+}
+
+.countdown-time {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.countdown-time div {
+  flex: 1;
+}
+
+.countdown-time span {
+  display: block;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.countdown-time small {
+  font-size: 13px;
+  color: #555;
+}
+
+.calendar-btn {
+  display: inline-block;
+  padding: 12px 26px;
+  border: 1px solid #333;
+  border-radius: 999px;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.ayat {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #444;
+}
+
+.rsvp-section {
+  padding: 90px 20px;
+  background: #d1f3c4;
+  display: flex;
+  justify-content: center;
+}
+
+.rsvp-card {
+  max-width: 420px;
+  width: 100%;
+  background: rgba(255,255,255,0.65);
+  backdrop-filter: blur(6px);
+  border-radius: 28px;
+  padding: 45px 28px;
+  text-align: center;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+  position: relative;
+}
+
+/* JUDUL */
+.rsvp-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+
+/* DESKRIPSI */
+.rsvp-text {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+/* SELECT */
+.rsvp-select {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  margin-bottom: 18px;
+  outline: none;
+}
+
+/* BUTTON */
+.rsvp-btn {
+  width: 100%;
+  padding: 14px;
+  background: #6B4F2D;
+  color: white;
+  border-radius: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.rsvp-btn:hover {
+  background: #5A4024;
+}
+
+.amplop-digital {
+  text-align: center;
+}
+
+.amplop-card, .qris-card {
+  background: white;
+  max-width: 340px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.bank-logo {
+  height: 35px;
+  margin: 10px auto;
+}
+
+.rek {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.nama {
+  font-size: 14px;
+  opacity: 0.7;
+  margin-bottom: 15px;
+}
+
+.qris-img {
+  width: 180px;
+  margin: 15px auto;
+}
+
+#notif-copy {
+  margin-top: 10px;
+  font-size: 14px;
+  color: green;
+}
+
+.copy-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 15px auto 0;
+  padding: 12px 28px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #7fae7a, #5b8f5b);
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.copy-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.copy-btn:active {
+  transform: scale(0.95);
+}
+
+.copy-btn .icon {
+  font-size: 16px;
+}
+
+.copy-btn.copied {
+  background: #3e7a3e;
+}
+
+.closing {
+  padding: 60px 20px;
+  background: #d1f3c4;
+  text-align: center;
+}
+
+.closing-card {
+  max-width: 420px;
+  margin: auto;
+}
+
+.closing-img {
+  width: 100%;
+  border-radius: 20px;
+  margin-bottom: 24px;
+}
+
+.closing-text {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #4a4a4a;
+}
+
+.closing-sign {
+  margin-top: 20px;
+  font-style: italic;
+}
+
+.closing-name {
+  margin-top: 12px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.closing-date {
+  font-size: 14px;
+  color: #666;
+}
+
+/* CSS untuk bagian Acara & Lokasi */
+.acara-lokasi-wrapper {
+  padding: 5rem 2rem;
+  background: rgb(187, 239, 177);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.acara-lokasi-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+  .acara-lokasi-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+.acara-box {
+  background: #f8f4f0;
+  border-radius: 20px;
+  padding: 2.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.acara-box:hover {
+  transform: translateY(-5px);
+}
+
+.lokasi-box {
+  background: #f8f4f0;
+  border-radius: 20px;
+  padding: 2.5rem;
+  border: 2px solid #d4a574;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.lokasi-box:hover {
+  transform: translateY(-5px);
+}
+
+.acara-title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.acara-title h3 {
+  font-size: 1.8rem;
+  color: #8b7355;
+  margin: 0;
+}
+
+.acara-title span {
+  font-size: 2rem;
+}
+
+.acara-date {
+  font-size: 1.3rem;
+  color: #2c2c2c;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.acara-detail {
+  background: white;
+  border-radius: 12px;
+  padding: 1.2rem;
+  margin: 1rem 0;
+  border-left: 4px solid #d4a574;
+}
+
+.detail-title {
+  font-weight: 600;
+  color: #2c2c2c;
+  margin-bottom: 0.3rem;
+  font-size: 1.1rem;
+}
+
+.detail-text {
+  color: #8b7355;
+  line-height: 1.6;
+}
+
+.btn {
+  display: inline-block;
+  background: #d4a574;
+  color: white;
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  text-decoration: none;
+  margin-top: 1rem;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  background: #8b7355;
+  transform: translateY(-3px);
+}
+
+/* DEFAULT (Laptop / Desktop) */
+.container {
+    width: 900px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 42px;
+}
+
+/* =============================
+   FIX HP TANPA UBAH DESKTOP
+   ============================= */
+@media (max-width: 768px) {
+
+  /* container biar gak melebar */
+  .container {
+    width: 95%;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  /* judul besar biar gak kepotong */
+  h1 {
+    font-size: 26px;
+  }
+
+  /* paragraf biar kebaca */
+  p {
+    font-size: 14px;
+  }
+
+  /* ⬇️ INI YANG BENAR */
+  #cover {
+    position: absolute;
+  }
+
+  #cover h1 {
+    font-size: 26px;
+    line-height: 1.2;
+  }
+
+  /* foto couple aman */
+  .oval-frame {
+    width: 200px;
+    height: 270px;
+  }
+
+  /* save the date title */
+  .save-content .title {
+    font-size: 38px;
+  }
+}
